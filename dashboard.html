@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | GTTI RYK</title>
+    <!-- External Resources -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body class="stakent-version">
+    <!-- Background Decorative Elements -->
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="w5.html" class="brand fw-bold text-decoration-none">GTTI <span
+                        style="color: var(--primary-accent)">RYK</span></a>
+                <button class="btn d-lg-none text-white border-0" id="closeSidebar"><i
+                        class="fas fa-times"></i></button>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item active"><i class="fas fa-th-large"></i> Dashboard</a>
+                <a href="my-courses.html" class="nav-item"><i class="fas fa-book"></i> My Courses</a>
+                <a href="attendance.html" class="nav-item"><i class="fas fa-calendar-check"></i> Attendance</a>
+                <a href="results.html" class="nav-item"><i class="fas fa-file-invoice"></i> Results</a>
+                <a href="schedule.html" class="nav-item"><i class="fas fa-clock"></i> Schedule</a>
+                <a href="settings.html" class="nav-item"><i class="fas fa-cog"></i> Settings</a>
+                <div class="mt-auto">
+                    <a href="w5.html" class="nav-item logout-item" style="color: var(--text-muted)"><i
+                            class="fas fa-sign-out-alt"></i> Logout</a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Topbar -->
+            <header class="topbar">
+                <div class="container-fluid d-flex align-items-center justify-content-between">
+                    <button class="btn text-white d-lg-none" id="toggleSidebar"><i class="fas fa-bars"></i></button>
+                    <div class="search-bar d-none d-md-flex">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search for courses, results...">
+                    </div>
+                    <div class="topbar-actions d-flex align-items-center gap-4">
+                        <div class="notifications position-relative">
+                            <i class="fas fa-bell"></i>
+                            <span class="badge position-absolute top-0 start-100 translate-middle p-1 rounded-circle"
+                                style="background-color: var(--secondary-accent)"></span>
+                        </div>
+                        <div class="user-profile d-flex align-items-center gap-3">
+                            <div class="user-info text-end d-none d-sm-block">
+                                <span class="d-block fw-bold" style="font-size: 0.95rem;">Syeda Malaika</span>
+                                <small class="text-muted" style="font-size: 0.8rem;">ID: 2024-ITC-042</small>
+                            </div>
+                            <div class="user-avatar">
+                                <img src="https://ui-avatars.com/api/?name=Syeda+Malaika&background=10B981&color=fff"
+                                    alt="User">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Sections -->
+            <div id="dashboard" class="dashboard-section active p-4 p-lg-5">
+                <div class="content-wrapper">
+                    <div class="row g-4">
+                        <!-- Welcome Hero -->
+                        <div class="col-12">
+                            <div class="welcome-card p-5">
+                                <div class="position-relative z-1">
+                                    <h1 class="display-5 fw-bold mb-2">Welcome back, <span
+                                            style="color: var(--primary-accent)">Syeda Malaika!</span>
+                                    </h1>
+                                    <p class="text-muted fs-5 mb-0">You're making great progress this semester. Keep it
+                                        up!
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Stats Row -->
+                        <div class="col-xl-3 col-md-6">
+                            <div class="stats-card p-4">
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <div class="icon-box">
+                                        <i class="fas fa-graduation-cap"></i>
+                                    </div>
+                                    <span class="badge bg-success bg-opacity-10 text-success rounded-pill px-3 py-2">3.8
+                                        GPA</span>
+                                </div>
+                                <h2 class="fw-bold mb-1">6</h2>
+                                <p class="text-muted mb-0 font-weight-500">Active Courses</p>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-md-6">
+                            <div class="stats-card p-4">
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <div class="icon-box">
+                                        <i class="fas fa-user-check"></i>
+                                    </div>
+                                    <span class="badge bg-success bg-opacity-10 text-success rounded-pill px-3 py-2">On
+                                        Track</span>
+                                </div>
+                                <h2 class="fw-bold mb-1">94%</h2>
+                                <p class="text-muted mb-0 font-weight-500">Attendance</p>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-md-6">
+                            <div class="stats-card p-4">
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <div class="icon-box"
+                                        style="color: var(--secondary-accent); background: rgba(245, 158, 11, 0.05);">
+                                        <i class="fas fa-tasks"></i>
+                                    </div>
+                                    <span class="badge bg-danger bg-opacity-10 text-danger rounded-pill px-3 py-2">2
+                                        Overdue</span>
+                                </div>
+                                <h2 class="fw-bold mb-1">12</h2>
+                                <p class="text-muted mb-0 font-weight-500">Pending Tasks</p>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-md-6">
+                            <div class="stats-card p-4">
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <div class="icon-box" style="color: #3B82F6; background: rgba(59, 130, 246, 0.05);">
+                                        <i class="fas fa-medal"></i>
+                                    </div>
+                                    <span
+                                        class="badge bg-primary bg-opacity-10 text-primary rounded-pill px-3 py-2">Rank
+                                        #4</span>
+                                </div>
+                                <h2 class="fw-bold mb-1">1250</h2>
+                                <p class="text-muted mb-0 font-weight-500">Skill Points</p>
+                            </div>
+                        </div>
+
+                        <!-- Main Dashboard Grid -->
+                        <div class="col-xl-8">
+                            <div class="glass p-5 rounded-xl h-100" style="border-radius: var(--radius-xl);">
+                                <div class="d-flex justify-content-between align-items-center mb-5">
+                                    <h4 class="fw-bold mb-0">Performance Overview</h4>
+                                    <select
+                                        class="form-select w-auto bg-dark border-secondary text-white rounded-pill px-4">
+                                        <option>Semester 1</option>
+                                        <option>Semester 2</option>
+                                    </select>
+                                </div>
+                                <div style="height: 350px;">
+                                    <canvas id="performanceChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-xl-4">
+                            <div class="glass p-5 rounded-xl h-100" style="border-radius: var(--radius-xl);">
+                                <h4 class="fw-bold mb-5">Upcoming Deadlines</h4>
+                                <div class="deadline-list">
+                                    <div class="deadline-item">
+                                        <div class="d-flex justify-content-between align-items-center mb-2">
+                                            <h6 class="fw-bold mb-0">Web Dev Project</h6>
+                                            <span
+                                                class="badge bg-success bg-opacity-10 text-success rounded-pill px-3">Today</span>
+                                        </div>
+                                        <p class="text-muted small mb-0">Submit the React Portfolio v2</p>
+                                    </div>
+                                    <div class="deadline-item">
+                                        <div class="d-flex justify-content-between align-items-center mb-2">
+                                            <h6 class="fw-bold mb-0">Networking Quiz</h6>
+                                            <span
+                                                class="badge bg-warning bg-opacity-10 text-warning rounded-pill px-3">Tomorrow</span>
+                                        </div>
+                                        <p class="text-muted small mb-0">Chapter 4-6 Fundamentals</p>
+                                    </div>
+                                    <div class="deadline-item">
+                                        <div class="d-flex justify-content-between align-items-center mb-2">
+                                            <h6 class="fw-bold mb-0">UI/UX Case Study</h6>
+                                            <span class="badge bg-info bg-opacity-10 text-info rounded-pill px-3">4
+                                                Jan</span>
+                                        </div>
+                                        <p class="text-muted small mb-0">Design Thinking Process</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+
+</html>

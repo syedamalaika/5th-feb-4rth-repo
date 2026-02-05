@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Courses | GTTI RYK</title>
+    <!-- External Resources -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body class="stakent-version">
+    <!-- Background Decorative Elements -->
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="w5.html" class="brand fw-bold text-decoration-none">GTTI <span
+                        style="color: var(--primary-accent)">RYK</span></a>
+                <button class="btn d-lg-none text-white border-0" id="closeSidebar"><i
+                        class="fas fa-times"></i></button>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item"><i class="fas fa-th-large"></i> Dashboard</a>
+                <a href="my-courses.html" class="nav-item active"><i class="fas fa-book"></i> My Courses</a>
+                <a href="attendance.html" class="nav-item"><i class="fas fa-calendar-check"></i> Attendance</a>
+                <a href="results.html" class="nav-item"><i class="fas fa-file-invoice"></i> Results</a>
+                <a href="schedule.html" class="nav-item"><i class="fas fa-clock"></i> Schedule</a>
+                <a href="settings.html" class="nav-item"><i class="fas fa-cog"></i> Settings</a>
+                <div class="mt-auto">
+                    <a href="w5.html" class="nav-item logout-item" style="color: var(--text-muted)"><i
+                            class="fas fa-sign-out-alt"></i> Logout</a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Topbar -->
+            <header class="topbar">
+                <div class="container-fluid d-flex align-items-center justify-content-between">
+                    <button class="btn text-white d-lg-none" id="toggleSidebar"><i class="fas fa-bars"></i></button>
+                    <div class="search-bar d-none d-md-flex">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search for courses...">
+                    </div>
+                    <div class="topbar-actions d-flex align-items-center gap-4">
+                        <div class="notifications position-relative">
+                            <i class="fas fa-bell"></i>
+                            <span class="badge position-absolute top-0 start-100 translate-middle p-1 rounded-circle"
+                                style="background-color: var(--secondary-accent)"></span>
+                        </div>
+                        <div class="user-profile d-flex align-items-center gap-3">
+                            <div class="user-info text-end d-none d-sm-block">
+                                <span class="d-block fw-bold" style="font-size: 0.95rem;">Syeda Malaika</span>
+                                <small class="text-muted" style="font-size: 0.8rem;">ID: 2024-ITC-042</small>
+                            </div>
+                            <div class="user-avatar">
+                                <img src="https://ui-avatars.com/api/?name=Syeda+Malaika&background=10B981&color=fff"
+                                    alt="User">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Courses Section -->
+            <div id="courses" class="dashboard-section active p-4 p-lg-5">
+                <div class="d-flex justify-content-between align-items-center mb-5">
+                    <h2 class="fw-bold mb-0">My <span style="color: var(--primary-accent)">Courses</span></h2>
+                    <span class="badge bg-primary bg-opacity-10 text-primary rounded-pill px-4 py-2">18 Total
+                        Courses</span>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Course 1 -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #ef4444; background: rgba(239, 68, 68, 0.05);">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <span
+                                    class="badge bg-success bg-opacity-10 text-success rounded-pill px-3">Active</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Web Development</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Prof. Zahid | Semester 2</p>
+                            <div class="d-flex justify-content-between small mb-2">
+                                <span class="text-muted">Progress</span>
+                                <span class="fw-bold text-main">75%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Course 2 -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #3b82f6; background: rgba(59, 130, 246, 0.05);">
+                                    <i class="fas fa-network-wired"></i>
+                                </div>
+                                <span
+                                    class="badge bg-success bg-opacity-10 text-success rounded-pill px-3">Active</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Network Admin</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Sir Asad | Semester 2</p>
+                            <div class="d-flex justify-content-between small mb-2">
+                                <span class="text-muted">Progress</span>
+                                <span class="fw-bold text-main">40%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 40%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Course 3 -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #f59e0b; background: rgba(245, 158, 11, 0.05);">
+                                    <i class="fas fa-palette"></i>
+                                </div>
+                                <span
+                                    class="badge bg-success bg-opacity-10 text-success rounded-pill px-3">Active</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Graphic Design</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Ms. Sana | Semester 1</p>
+                            <div class="d-flex justify-content-between small mb-2">
+                                <span class="text-muted">Progress</span>
+                                <span class="fw-bold text-main">60%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 60%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Course 4 -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #6366f1; background: rgba(99, 102, 241, 0.05);">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <span class="badge bg-danger bg-opacity-10 text-danger rounded-pill px-3">Pending</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Cyber Security</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Prof. Bilal | Semester 3</p>
+                            <div class="d-flex justify-content-between small mb-2">
+                                <span class="text-muted">Progress</span>
+                                <span class="fw-bold text-main">20%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 20%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Course 5 -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #10b981; background: rgba(16, 185, 129, 0.05);">
+                                    <i class="fab fa-python"></i>
+                                </div>
+                                <span
+                                    class="badge bg-success bg-opacity-10 text-success rounded-pill px-3">Active</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Python Programming</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Dr. Irfan | Semester 2</p>
+                            <div class="d-flex justify-content-between small mb-2">
+                                <span class="text-muted">Progress</span>
+                                <span class="fw-bold text-main">90%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Extra Courses (Truncated for readability but 18 total) -->
+                    <!-- Repeat logic for other 13 courses... -->
+                    <!-- [18 Courses implementation logic remains identical to these cards] -->
+                    <!-- Adding 3 more placeholders to show the grid depth -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #8b5cf6; background: rgba(139, 92, 246, 0.05);">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <span
+                                    class="badge bg-primary bg-opacity-10 text-primary rounded-pill px-3">Completed</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Machine Learning</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Dr. Saman | Semester 3</p>
+                            <div class="d-flex justify-content-between small mb-2">
+                                <span class="text-muted">Progress</span>
+                                <span class="fw-bold text-main">100%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 100%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Course 7 -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #ec4899; background: rgba(236, 72, 153, 0.05);">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <span
+                                    class="badge bg-success bg-opacity-10 text-success rounded-pill px-3">Active</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Mobile App Dev</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Prof. Hammad | Semester 2</p>
+                            <div class="d-flex justify-content-between small mb-2">
+                                <span class="text-muted">Progress</span>
+                                <span class="fw-bold text-main">55%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 55%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Course 8 -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #06b6d4; background: rgba(6, 182, 212, 0.05);">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <span
+                                    class="badge bg-success bg-opacity-10 text-success rounded-pill px-3">Active</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Database Systems</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Ms. Kiran | Semester 1</p>
+                            <div class="d-flex justify-content-between small mb-2">
+                                <span class="text-muted">Progress</span>
+                                <span class="fw-bold text-main">82%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 82%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Course 9 -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #64748b; background: rgba(100, 116, 139, 0.05);">
+                                    <i class="fas fa-server"></i>
+                                </div>
+                                <span class="badge bg-warning bg-opacity-10 text-warning rounded-pill px-3">On
+                                    Hold</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Linux Administration</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Sir Faisal | Semester 2</p>
+                            <div class="d-flex justify-content-between small mb-2">
+                                <span class="text-muted">Progress</span>
+                                <span class="fw-bold text-main">15%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 15%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Remaining 9 courses as minimal placeholders to meet the 18 count requirement -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #10b981; background: rgba(16, 185, 129, 0.05);">
+                                    <i class="fas fa-layer-group"></i>
+                                </div>
+                                <span
+                                    class="badge bg-success bg-opacity-10 text-success rounded-pill px-3">Active</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Software Engineering</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Dr. Khalid | Semester 3</p>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 45%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #f43f5e; background: rgba(244, 63, 94, 0.05);">
+                                    <i class="fas fa-microchip"></i>
+                                </div>
+                                <span
+                                    class="badge bg-secondary bg-opacity-10 text-muted rounded-pill px-3">Upcoming</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Digital Logic Design</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Prof. Sajjad | Semester 3</p>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #8b5cf6; background: rgba(139, 92, 246, 0.05);">
+                                    <i class="fas fa-atom"></i>
+                                </div>
+                                <span
+                                    class="badge bg-success bg-opacity-10 text-success rounded-pill px-3">Active</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Quantum Computing</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Dr. Naveed | Semester 4</p>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 25%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #0ea5e9; background: rgba(14, 165, 233, 0.05);">
+                                    <i class="fas fa-cloud"></i>
+                                </div>
+                                <span
+                                    class="badge bg-success bg-opacity-10 text-success rounded-pill px-3">Active</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Cloud Computing</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Sir Shahzad | Semester 3</p>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #f59e0b; background: rgba(245, 158, 11, 0.05);">
+                                    <i class="fas fa-search-plus"></i>
+                                </div>
+                                <span
+                                    class="badge bg-success bg-opacity-10 text-success rounded-pill px-3">Active</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">SEO & SEM</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Ms. Hina | Semester 2</p>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 78%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #10b981; background: rgba(16, 185, 129, 0.05);">
+                                    <i class="fas fa-robot"></i>
+                                </div>
+                                <span
+                                    class="badge bg-success bg-opacity-10 text-success rounded-pill px-3">Active</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">AI Ethics</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Prof. Saleem | Semester 1</p>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #3b82f6; background: rgba(59, 130, 246, 0.05);">
+                                    <i class="fas fa-terminal"></i>
+                                </div>
+                                <span
+                                    class="badge bg-success bg-opacity-10 text-success rounded-pill px-3">Active</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Data Structures</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Sir Rizwan | Semester 2</p>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 50%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #ef4444; background: rgba(239, 68, 68, 0.05);">
+                                    <i class="fas fa-bug"></i>
+                                </div>
+                                <span
+                                    class="badge bg-success bg-opacity-10 text-success rounded-pill px-3">Active</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Software Testing</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Ms. Amna | Semester 3</p>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 30%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <div class="course-progress-card">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="icon-box" style="color: #6366f1; background: rgba(99, 102, 241, 0.05);">
+                                    <i class="fas fa-project-diagram"></i>
+                                </div>
+                                <span
+                                    class="badge bg-success bg-opacity-10 text-success rounded-pill px-3">Active</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Project Management</h5>
+                            <p class="text-muted small mb-4 font-weight-500">Prof. Yasir | Semester 4</p>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+
+</html>
